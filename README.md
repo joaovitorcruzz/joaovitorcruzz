@@ -15,33 +15,15 @@ PHP · Laravel · Mensageria · Sistemas distribuídos
 
 ---
 
-Sou desenvolvedor backend sênior, com foco em **PHP e Laravel**. Trabalho com APIs, integrações, mensageria e aplicações multi-tenant, atuando em processamento assíncrono, performance de bancos de dados e operação em produção.
+Sou o João, desenvolvedor com foco em **backend, PHP e Laravel**. No dia a dia, construo APIs, conecto serviços e trabalho com filas, mensageria e bancos de dados para manter aplicações funcionando em produção.
 
-Minha experiência inclui escalabilidade horizontal, evolução de sistemas legados e tratamento de falhas em fluxos distribuídos. Também atuo no desenvolvimento full stack, com interfaces web e aplicações em Go e Flutter.
+Gosto de transformar regras de negócio em soluções que facilitem a operação de quem usa o sistema. Meu trabalho também passa pelas interfaces: de painéis em Vue e Next.js a aplicações em Flutter e APIs em Go.
 
-> Grande parte do meu trabalho está em repositórios privados de empresas. As experiências abaixo descrevem contribuições sem expor código ou informações internas.
+> Boa parte do que desenvolvo está em repositórios privados de empresas. Por aqui, compartilho projetos pessoais e um pouco das tecnologias com que trabalho.
 
-## Experiência profissional
+## Minha caixa de ferramentas
 
-### Ymonetize · Desenvolvedor Backend Sênior
-
-**2024 – atual**
-
-- Desenvolvimento de APIs REST e integrações com o ecossistema Meta, incluindo Facebook e Messenger.
-- Evolução de sistemas de mensageria com **Laravel, Redis e Horizon**, filas assíncronas e distribuição de carga entre instâncias.
-- Otimização de consultas SQL e migrações em ambientes multi-tenant, com análise de índices e planos de execução.
-- Implementação de estratégias de retry, timeout e tratamento de falhas em processamento assíncrono.
-- Deploy e sustentação de aplicações em **Linux e Docker**, investigação de incidentes em produção e apoio a decisões técnicas.
-
-### The Doctors · Desenvolvedor Web Freelancer
-
-**Janeiro – junho de 2024**
-
-Desenvolvimento de e-commerce para produtos da área médica com **Next.js, TypeScript e SCSS**, incluindo visualização de produtos, previews e vídeos incorporados.
-
-## Stack principal
-
-### Backend, dados e processamento assíncrono
+### No centro do meu trabalho
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -51,9 +33,7 @@ Desenvolvimento de e-commerce para produtos da área médica com **Next.js, Type
 ![Laravel Horizon](https://img.shields.io/badge/Laravel_Horizon-405263?style=for-the-badge&logo=laravel&logoColor=white)
 ![REST](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
 
-**Foco técnico:** APIs e webhooks · Jobs e filas · Arquitetura multi-tenant · Escalabilidade horizontal · Otimização SQL · Cache · Idempotência e tratamento de falhas
-
-### Infraestrutura, qualidade e entrega
+### Para testar, publicar e manter em produção
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -62,13 +42,11 @@ Desenvolvimento de e-commerce para produtos da área médica com **Next.js, Type
 ![PHPUnit](https://img.shields.io/badge/PHPUnit-3C9CD7?style=for-the-badge)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
-Docker Compose · GitHub Container Registry · CI/CD · Logs e monitoramento · Testes automatizados · Autenticação e autorização
+Docker Compose · GHCR · CI/CD · Testes automatizados · Logs e monitoramento
 
-## Tecnologias complementares
+### Também fazem parte dos meus projetos
 
-Utilizadas em projetos web, automações e aplicações Flutter, complementando minha atuação principal em backend.
-
-### Linguagens
+**Linguagens**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -76,7 +54,7 @@ Utilizadas em projetos web, automações e aplicações Flutter, complementando 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-### Frameworks e bibliotecas
+**Frameworks e bibliotecas**
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
@@ -86,45 +64,22 @@ Utilizadas em projetos web, automações e aplicações Flutter, complementando 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### Dados, APIs e ferramentas
+**Dados, APIs e ferramentas**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-## Contribuições em projetos
+## O que você encontra no meu trabalho
 
-### Gestão e operação
+- **APIs e mensageria:** integrações entre plataformas, webhooks e processamento assíncrono com Laravel, Redis e Horizon.
+- **Gestão e operação:** painéis, calendários integrados, cardápios digitais e ferramentas para organizar o dia a dia de negócios.
+- **Delivery:** contribuições em uma API Go e portais Flutter para clientes, restaurantes, entregadores e administração.
+- **Automações e experiências web:** busca de produtos, distribuição de ofertas, vitrines e funis interativos.
 
-Contribuições em uma plataforma de gestão para negócios de alimentação, incluindo um **calendário operacional integrado a sete fontes de dados**, melhorias em cardápios públicos e validação de campos monetários.
+## Fora dos projetos de empresas
 
-Também desenvolvi um sistema de gestão de projetos, materiais e recebimentos com **Laravel e Livewire**, com dashboard financeiro e preparação de deploy em containers.
-
-### Delivery com Go e Flutter
-
-Atuação em um ecossistema com API em **Go e GraphQL** e portais em **Flutter Web** para consumidores, restaurantes, entregadores e administração.
-
-Minhas contribuições incluem resumos operacionais, troca de senha, regras de entrega, testes e evolução das interfaces com componentes visuais compartilhados.
-
-### Automação de ofertas e vitrines
-
-Desenvolvimento de funcionalidades para busca e importação de produtos, configuração de integrações e automação da distribuição de ofertas em um painel **Laravel e Vue**.
-
-Contribuições também em uma vitrine **Next.js**, com páginas públicas de produtos, consumo de API, ajustes de imagens e pré-renderização.
-
-### Funis interativos
-
-Construção de um editor de funis com etapas, blocos, coleta de respostas e navegação condicional, envolvendo **backend Laravel e interface Vue**.
-
-## Projeto pessoal
-
-**Immersion TV** — MVP de TV virtual com **Go, Next.js e MySQL**. Inclui catálogo e programação de vídeos reproduzidos pelo player oficial do YouTube, interface adaptada para celular e publicação de imagens Docker pelo GitHub Actions.
-
-## Formação e idiomas
-
-**Tecnólogo em Análise e Desenvolvimento de Sistemas** · Universidade Cesumar · 2023–2025
-
-Português nativo · Inglês intermediário
+Tenho desenvolvido o **Immersion TV**, um experimento de TV virtual com **Go, Next.js e MySQL**: catálogo, grade de programação e vídeos reproduzidos pelo player oficial do YouTube.
 
 ---
 
